@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@import "./tokens.css";
+
+@import "./animations.css";
+
+
+/* ==============================
+   BASE STYLES
+============================== */
+
+@layer base {
+
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 100px;
+
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+        @apply bg-background text-body font-body;
+
+        min-height: 100dvh;
+        overflow-x: clip;
+    }
+
+    #root {
+        min-height: 100dvh;
+        isolation: isolate;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        @apply font-heading text-heading;
+    }
+
+    button {
+        cursor: pointer;
+    }
+
+    button:disabled {
+        cursor: not-allowed;
+    }
+
+    img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+
+    ::selection {
+        background-color: var(--color-primary);
+        color: white;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--color-primary-light);
+        outline-offset: 5px;
+    }
+
+}
+
+
+/* ==============================
+   SCROLLBAR
+============================== */
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #363946;
+    border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-primary);
+}
+
+
+/* ==============================
+   REUSABLE LAYOUT CLASSES
+============================== */
+
+@layer components {
+
+    .portfolio-container {
+        @apply mx-auto w-full max-w-portfolio;
+
+        padding-inline: clamp(20px, 4vw, 72px);
+    }
+
+    .section-spacing {
+        padding-block: clamp(72px, 10vw, 144px);
+    }
+
+    .portfolio-grid {
+        @apply grid grid-cols-4 gap-4;
+
+        @apply md:grid-cols-8 md:gap-5;
+
+        @apply lg:grid-cols-12 lg:gap-6;
+    }
+
+
+    /* Hero typography */
+
+    .hero-heading {
+        @apply font-heading font-bold text-heading;
+
+        font-size: clamp(3.25rem, 6.4vw, 6.75rem);
+
+        letter-spacing: -0.065em;
+
+        line-height: 1.03;
+
+        text-wrap: balance;
+    }
+
+
+    /* Decorative italic typography */
+
+    .display-text {
+        @apply font-display italic font-normal;
+
+        letter-spacing: -0.035em;
+
+        color: var(--color-primary-light);
+    }
+
+
+    /* Section headings */
+
+    .section-heading {
+        @apply font-heading font-bold text-heading;
+
+        font-size: clamp(2.5rem, 5vw, 5rem);
+
+        letter-spacing: -0.055em;
+
+        line-height: 1.1;
+    }
+
+
+    /* Paragraphs */
+
+    .body-text {
+        @apply font-body text-muted;
+
+        font-size: clamp(1rem, 1.4vw, 1.375rem);
+
+        line-height: 1.6;
+    }
+
+
+    /* Small technical labels */
+
+    .technical-label {
+        @apply font-mono text-xs uppercase font-medium;
+
+        letter-spacing: 0.18em;
+    }
+
+
+    /* Common card styling */
+
+    .surface-card {
+        @apply relative overflow-hidden;
+
+        @apply rounded-card border border-border;
+
+        @apply bg-surface;
+
+        @apply transition-all duration-300 ease-smooth;
+    }
+
+    .surface-card:hover {
+        @apply border-border-hover;
+    }
+}
