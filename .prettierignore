@@ -1,0 +1,17 @@
+node_modules
+dist
+build
+coverage
+
+package-lock.json
+
+.env
+.env.*
+
+*.min.js
+*.min.css
+
+public/documents
+public/models
+
+*.svg

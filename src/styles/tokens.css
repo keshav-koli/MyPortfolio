@@ -1,5 +1,4 @@
 @theme {
-
     /* =========================
        BACKGROUND COLORS
     ========================= */
@@ -11,7 +10,6 @@
     --color-surface-hover: #171a26;
 
     --color-surface-elevated: #1d202c;
-
 
     /* =========================
        BRAND COLORS
@@ -25,7 +23,6 @@
 
     --color-secondary: #ff8500;
 
-
     /* =========================
        TYPOGRAPHY COLORS
     ========================= */
@@ -38,7 +35,6 @@
 
     --color-subtle: #85899a;
 
-
     /* =========================
        BORDERS
     ========================= */
@@ -46,7 +42,6 @@
     --color-border: #2b2e3a;
 
     --color-border-hover: #454b62;
-
 
     /* =========================
        STATUS COLORS
@@ -58,19 +53,17 @@
 
     --color-error: #ff6467;
 
-
     /* =========================
        FONT FAMILIES
     ========================= */
 
-    --font-heading: "Space Grotesk", sans-serif;
+    --font-heading: 'Space Grotesk', sans-serif;
 
-    --font-body: "DM Sans", sans-serif;
+    --font-body: 'DM Sans', sans-serif;
 
-    --font-display: "Instrument Serif", serif;
+    --font-display: 'Instrument Serif', serif;
 
-    --font-mono: "JetBrains Mono", monospace;
-
+    --font-mono: 'JetBrains Mono', monospace;
 
     /* =========================
        BORDER RADIUS
@@ -84,17 +77,13 @@
 
     --radius-pill: 100px;
 
-
     /* =========================
        CUSTOM SHADOWS
     ========================= */
 
-    --shadow-glow:
-        0 0 50px rgba(49, 85, 255, 0.2);
+    --shadow-glow: 0 0 50px rgba(49, 85, 255, 0.2);
 
-    --shadow-card:
-        0 16px 50px rgba(0, 0, 0, 0.18);
-
+    --shadow-card: 0 16px 50px rgba(0, 0, 0, 0.18);
 
     /* =========================
        TRANSITIONS
@@ -102,11 +91,9 @@
 
     --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
 
-
     /* =========================
        LAYOUT
     ========================= */
 
     --container-portfolio: 1440px;
-
 }

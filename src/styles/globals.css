@@ -1,16 +1,14 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
-@import "./tokens.css";
+@import './tokens.css';
 
-@import "./animations.css";
-
+@import './animations.css';
 
 /* ==============================
    BASE STYLES
 ============================== */
 
 @layer base {
-
     html {
         scroll-behavior: smooth;
         scroll-padding-top: 100px;
@@ -20,7 +18,7 @@
     }
 
     body {
-        @apply bg-background text-body font-body;
+        @apply bg-background font-body text-body;
 
         min-height: 100dvh;
         overflow-x: clip;
@@ -63,9 +61,7 @@
         outline: 2px solid var(--color-primary-light);
         outline-offset: 5px;
     }
-
 }
-
 
 /* ==============================
    SCROLLBAR
@@ -88,13 +84,11 @@
     background: var(--color-primary);
 }
 
-
 /* ==============================
    REUSABLE LAYOUT CLASSES
 ============================== */
 
 @layer components {
-
     .portfolio-container {
         @apply mx-auto w-full max-w-portfolio;
 
@@ -113,7 +107,6 @@
         @apply lg:grid-cols-12 lg:gap-6;
     }
 
-
     /* Hero typography */
 
     .hero-heading {
@@ -128,17 +121,15 @@
         text-wrap: balance;
     }
 
-
     /* Decorative italic typography */
 
     .display-text {
-        @apply font-display italic font-normal;
+        @apply font-display font-normal italic;
 
         letter-spacing: -0.035em;
 
         color: var(--color-primary-light);
     }
-
 
     /* Section headings */
 
@@ -152,7 +143,6 @@
         line-height: 1.1;
     }
 
-
     /* Paragraphs */
 
     .body-text {
@@ -163,15 +153,13 @@
         line-height: 1.6;
     }
 
-
     /* Small technical labels */
 
     .technical-label {
-        @apply font-mono text-xs uppercase font-medium;
+        @apply font-mono text-xs font-medium uppercase;
 
         letter-spacing: 0.18em;
     }
-
 
     /* Common card styling */
 
